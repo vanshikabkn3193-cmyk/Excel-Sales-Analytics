@@ -1,4 +1,4 @@
-# Excel-Sales-Analytics
+# Sales and Finance Analytics
 
 ## Project Overview
 
