@@ -1,4 +1,4 @@
-# Sales and Finance Analytics
+# P&L report
 
 ## Project Overview
 
